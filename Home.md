@@ -6,7 +6,7 @@ Simply add your groceries to virtual cart and they will be delivered to your doo
 Choosing to shop online for delivery means you can avoid putting extra miles on your foot, as well as save on gas and parking charges.
 This is a platform where consumer’s decision is given importance by the qualitative and quantitative method of data collection.
 ## Features of Online Grocery shopping
- 1) A quick overview of essential groceries based on the categories.
-2)Provides a platform for customers to get clear picture about different groceries, their quantities and cost of the items.
-3)Best offer display.
-4)user-friendly interface.
+* A quick overview of essential groceries based on the categories.
+* Provides a platform for customers to get clear picture about different groceries, their quantities and cost of the items.
+*Best offer display.
+* user-friendly interface.
