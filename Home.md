@@ -8,5 +8,5 @@ This is a platform where consumer’s decision is given importance by the qualit
 ## Features of Online Grocery shopping
 * A quick overview of essential groceries based on the categories.
 * Provides a platform for customers to get clear picture about different groceries, their quantities and cost of the items.
-*Best offer display.
+* Best offer display.
 * user-friendly interface.
