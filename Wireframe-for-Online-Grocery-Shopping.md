@@ -3,4 +3,10 @@ This Wireframe shows the skeletal of the project. It almost helps to conduct con
 The web page starts with a product logo on the top, which also consists of a dropdown menu at the left corner where the hyperlinks are handled.This makes the web page well ordered.The other sketchy wireframes follows the first page.
 
 ***
-
+## Hyperlinks
+* Login: A page which allows user to have a secured login.It also allows a new customer to register.
+* My address: To view or change the address of the customer.
+* My orders: To view previous amd present orders of the customer.
+* Offers: It shows the best offers available for the products.
+* FAQ: It answers the frequently asked questions related to the website.
+* About us: A page to display the details of the website.
